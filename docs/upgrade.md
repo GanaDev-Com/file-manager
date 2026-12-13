@@ -8,6 +8,18 @@
 composer update ganadev/file-manager
 ```
 
+Untuk mengunci versi stabil:
+
+```bash
+composer require ganadev/file-manager:^1.0
+```
+
+Kalau ingin versi pengembangan:
+
+```bash
+composer require ganadev/file-manager:dev-main
+```
+
 Kalau memakai path repository, pastikan folder package masih ada di lokasi yang tercatat di `composer.json`.
 
 ### 2. Jalankan migration

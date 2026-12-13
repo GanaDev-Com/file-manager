@@ -35,7 +35,13 @@ Kalau route dilindungi middleware login, pastikan Anda sudah login sebagai user 
 composer require ganadev/file-manager
 ```
 
-Kalau package belum tersedia di Packagist, gunakan langkah di bagian [Installation Alpha Edition](#installation-alpha-edition).
+Kalau perlu mengunci versi stabil:
+
+```bash
+composer require ganadev/file-manager:^1.0
+```
+
+Kalau butuh versi pengembangan, lihat bagian [Installation Alpha Edition](#installation-alpha-edition).
 
 ### 2. Jalankan installer
 
@@ -167,11 +173,21 @@ Periksa juga:
 
 ## Installation Alpha Edition
 
-Alpha Edition adalah cara memasang package sebelum tersedia di Packagist.
+Alpha Edition adalah versi pengembangan, yaitu branch `main` yang belum diberi tag rilis. Versi stabil terbaru tersedia di Packagist.
 
-### 1. Daftarkan path repository
+Gunakan Alpha Edition hanya kalau Anda butuh perubahan yang belum masuk rilis stabil.
 
-Tambahkan ke `composer.json` project:
+### 1. Pasang dari Packagist
+
+```bash
+composer require ganadev/file-manager:dev-main
+```
+
+### 2. Atau pasang dari folder lokal
+
+Cara ini dipakai saat mengembangkan package.
+
+Tambahkan path repository ke `composer.json` project:
 
 ```json
 "repositories": [
@@ -187,7 +203,7 @@ Tambahkan ke `composer.json` project:
 
 `url` adalah jalur relatif dari folder project ke folder package. Sesuaikan dengan lokasi package di komputer Anda.
 
-### 2. Pasang versi dev
+Lalu pasang versi dev:
 
 ```bash
 composer require ganadev/file-manager:@dev
@@ -219,9 +235,10 @@ php artisan storage:link
 
 ### Catatan Alpha Edition
 
-- Versi package akan terbaca `dev-main` atau nama branch Git package.
-- Jangan pakai path repository di server production.
-- Kalau folder package dihapus, project tidak bisa di-`composer install` sampai path diperbaiki.
+- `dev-main` berubah setiap ada commit baru di branch `main`.
+- Jangan pakai `dev-main` atau path repository di server production.
+- Untuk production, gunakan `^1.0`.
+- Kalau memakai path repository, project bergantung pada folder package. Kalau folder dihapus, `composer install` gagal sampai path diperbaiki.
 
 ## What's Next
 

@@ -35,7 +35,7 @@ php artisan storage:link
 
 Buka `/admin/file-manager`.
 
-Kalau package belum tersedia di Packagist, lihat panduan path repository di [docs/installation.md](docs/installation.md).
+Package tersedia di Packagist: [ganadev/file-manager](https://packagist.org/packages/ganadev/file-manager).
 
 ## Dokumentasi
 
