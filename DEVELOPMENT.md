@@ -2,6 +2,8 @@
 
 Dokumen ini untuk orang yang mengubah isi package, bukan untuk yang memasangnya. Untuk instalasi, baca `README.md`.
 
+Dokumentasi pengguna ada di folder [`DOCS/`](DOCS/home.md).
+
 ## Lokasi package
 
 Package ini dikembangkan di luar project Laravel, lalu dipakai project lewat path repository.
