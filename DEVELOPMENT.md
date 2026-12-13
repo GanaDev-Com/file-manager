@@ -2,7 +2,7 @@
 
 Dokumen ini untuk orang yang mengubah isi package, bukan untuk yang memasangnya. Untuk instalasi, baca `README.md`.
 
-Dokumentasi pengguna ada di folder [`DOCS/`](DOCS/home.md).
+Dokumentasi pengguna ada di folder [`docs/`](docs/home.md).
 
 ## Lokasi package
 

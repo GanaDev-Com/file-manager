@@ -138,5 +138,5 @@ Jangan menyertakan isi file privat, password, atau token.
 1. Jelaskan kasus pemakaian.
 2. Cek apakah fitur bisa memakai config yang sudah ada.
 3. Tambah test.
-4. Perbarui dokumentasi di `DOCS/`.
+4. Perbarui dokumentasi di `docs/`.
 5. Perbarui `README.md` kalau fitur termasuk unggulan.

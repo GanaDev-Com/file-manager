@@ -35,21 +35,21 @@ php artisan storage:link
 
 Buka `/admin/file-manager`.
 
-Kalau package belum tersedia di Packagist, lihat panduan path repository di [DOCS/installation.md](DOCS/installation.md).
+Kalau package belum tersedia di Packagist, lihat panduan path repository di [docs/installation.md](docs/installation.md).
 
 ## Dokumentasi
 
 | Dokumen | Isi |
 |---|---|
-| [Home](DOCS/home.md) | gambaran package, fitur, konsep publik/privat |
-| [Installation](DOCS/installation.md) | requirement, instalasi lengkap, versi alpha |
-| [Integration](DOCS/integration.md) | picker, tombol standalone, JavaScript, WYSIWYG, embed |
-| [Config](DOCS/config.md) | penjelasan semua key konfigurasi |
-| [Customization](DOCS/customization.md) | routes, views, translations |
-| [Events](DOCS/events.md) | event yang tersedia |
-| [Upgrade](DOCS/upgrade.md) | cara memperbarui package |
-| [Contribution](DOCS/contribution.md) | cara berkontribusi |
-| [Security](DOCS/security.md) | keamanan file dan rekomendasi production |
+| [Home](docs/home.md) | gambaran package, fitur, konsep publik/privat |
+| [Installation](docs/installation.md) | requirement, instalasi lengkap, versi alpha |
+| [Integration](docs/integration.md) | picker, tombol standalone, JavaScript, WYSIWYG, embed |
+| [Config](docs/config.md) | penjelasan semua key konfigurasi |
+| [Customization](docs/customization.md) | routes, views, translations |
+| [Events](docs/events.md) | event yang tersedia |
+| [Upgrade](docs/upgrade.md) | cara memperbarui package |
+| [Contribution](docs/contribution.md) | cara berkontribusi |
+| [Security](docs/security.md) | keamanan file dan rekomendasi production |
 
 Panduan untuk pengelola package ada di [DEVELOPMENT.md](DEVELOPMENT.md).
 
