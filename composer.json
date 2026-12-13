@@ -1,0 +1,37 @@
+{
+    "name": "ganadev/file-manager",
+    "description": "Multifunctional file manager for Laravel (media, documents, code, trash, audit).",
+    "type": "library",
+    "license": "MIT",
+    "require": {
+        "php": "^8.3",
+        "illuminate/console": "^13.0",
+        "illuminate/database": "^13.0",
+        "illuminate/filesystem": "^13.0",
+        "illuminate/pagination": "^13.0",
+        "illuminate/routing": "^13.0",
+        "illuminate/support": "^13.0",
+        "illuminate/view": "^13.0",
+        "intervention/image": "^4.4"
+    },
+    "suggest": {
+        "ext-zip": "Required for creating ZIP archives",
+        "ext-gd": "Required when using the GD image driver",
+        "ext-imagick": "Required when using the Imagick image driver",
+        "ext-mbstring": "Required for multibyte filename handling"
+    },
+    "autoload": {
+        "psr-4": {
+            "Ganadev\\FileManager\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Ganadev\\FileManager\\FileManagerServiceProvider"
+            ]
+        }
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true
+}

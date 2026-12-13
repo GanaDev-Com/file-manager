@@ -1,0 +1,25 @@
+{
+    "name": "ganadev-file-manager",
+    "private": true,
+    "type": "module",
+    "scripts": {
+        "build": "vite build"
+    },
+    "devDependencies": {
+        "@codemirror/lang-css": "^6.3.1",
+        "@codemirror/lang-html": "^6.4.12",
+        "@codemirror/lang-javascript": "^6.2.5",
+        "@codemirror/lang-json": "^6.0.2",
+        "@codemirror/lang-markdown": "^6.5.3",
+        "@codemirror/lang-php": "^6.0.2",
+        "@codemirror/lang-sql": "^6.10.0",
+        "@codemirror/lang-xml": "^6.1.0",
+        "@popperjs/core": "^2.11.8",
+        "alpinejs": "^3.17.6",
+        "bootstrap": "^5.3.9",
+        "bootstrap-icons": "^1.11.3",
+        "codemirror": "^6.0.2",
+        "cropperjs": "^1.6.2",
+        "vite": "^8.4.2"
+    }
+}
